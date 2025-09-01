@@ -1,0 +1,15 @@
+location = "East US"
+rg_name = "rg_prac_prod_01"
+vnet_name = "vnet_prac_eastus_01"
+address_space = ["10.0.0.0/16"]
+subnet_name = "snet_prac_eastus_01"
+subnet_address = ["10.1.0.0/24"]
+nsg_name = "nsgsnet1_hub_prod_01"
+route_table_name = "rt1_myapp_01"
+network_watcher_name = "nw_prac_eastus_01"
+firewall_snet_name = "AzureFirewallSubnet"
+fw_snet_address_space = ["10.2.0.0/24"]
+firewall_name = "FWhub_prac_prod_01"
+public_ip_name = "pip_firewall_prod_eastus_01"
+pip_config_name = "pip_config_firewall_prod_eastus_01"
+log_analytics_ws_name = "loganalytics_prac_prod_eastus_01"
